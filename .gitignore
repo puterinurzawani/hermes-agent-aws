@@ -1,0 +1,17 @@
+# Secrets and local runtime config
+.env
+*.env
+.hermes/
+config.yaml
+*.pem
+*.key
+auth.json
+
+# Files created when dragging from Windows into WSL
+*Zone.Identifier
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
