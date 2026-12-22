@@ -2,7 +2,7 @@
 
 A self-hosted AI booking assistant for a private chauffeur business, running [Hermes Agent](https://hermes-agent.nousresearch.com) (Nous Research) on Amazon EC2 and reachable through Telegram. The deployment has **no inbound ports**, keeps **secrets in SSM Parameter Store**, and runs on the **AWS Free Tier**.
 
-![Telegram demo](screenshots/telegram-demo.png)
+<img src="screenshots/telegram-demo.png" alt="Telegram demo" width="360">
 
 ## What it does
 
